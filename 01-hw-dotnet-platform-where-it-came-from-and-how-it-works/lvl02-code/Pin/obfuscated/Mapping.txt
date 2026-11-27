@@ -1,0 +1,17 @@
+Renamed Types:
+
+[Pin]Program -> [Pin]A.A
+{
+	[Pin]Program::<Main>$[1]( [System.Runtime]System.String[] ) -> A
+	[Pin]Program::<<Main>$>g__IsCorrect|0_0[2]( [System.Runtime]System.Int32, [System.Runtime]System.Int32 ) -> A
+
+	[Pin]Program::.ctor[0]( ) skipped:  special name
+}
+
+Skipped Types:
+
+Renamed Resources:
+
+
+Skipped Resources:
+
