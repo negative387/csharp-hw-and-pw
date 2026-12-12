@@ -2,8 +2,8 @@
 
 # Скріншоти
 
-![1-1-run.png](screenshots\1-1-run.png)
-![1-2-ref.png](screenshots\1-2-ref.png)
+![1-1-run.png](screenshots/1-1-run.png)
+![1-2-ref.png](screenshots/1-2-ref.png)
 
 # Відповіді
 
@@ -15,9 +15,9 @@
 
 # Скріншоти
 
-![2-1-run.png](screenshots\2-1-run.png)
-![2-2-title.png](screenshots\2-2-title.png)
-![2-3-globbing.png](screenshots\2-3-globbing.png)
+![2-1-run.png](screenshots/2-1-run.png)
+![2-2-title.png](screenshots/2-2-title.png)
+![2-3-globbing.png](screenshots/2-3-globbing.png)
 
 # Відповіді
 
